@@ -1,0 +1,11 @@
+Welcome to the Amazon-clone wiki!
+![amazon_logo](https://github.com/ishika184/Amazon-clone/assets/98172817/5a21b308-c5b6-4774-be36-8df79bc7904e)
+![box1_image](https://github.com/ishika184/Amazon-clone/assets/98172817/dfc9112e-8456-421a-b594-afb50bf08226)
+![box2_image](https://github.com/ishika184/Amazon-clone/assets/98172817/a02584f5-04b0-4a38-b0db-94c8a8768066)
+![box3_image](https://github.com/ishika184/Amazon-clone/assets/98172817/a4aba15a-692c-466a-b2f2-ec827d336e8b)
+![box4_image](https://github.com/ishika184/Amazon-clone/assets/98172817/496dcc20-8013-4e7e-9418-7b40f33047f2)
+![box5_image](https://github.com/ishika184/Amazon-clone/assets/98172817/8ee8dbf5-fc83-4933-b009-644526a49268)
+![box6_image](https://github.com/ishika184/Amazon-clone/assets/98172817/afe496d8-f142-4d44-a2bc-cff4a223cde5)
+![box7_image](https://github.com/ishika184/Amazon-clone/assets/98172817/0cc4bf44-0ad4-4fca-a060-dcbe1cdae942)
+![box8_image](https://github.com/ishika184/Amazon-clone/assets/98172817/f78cd956-c721-45d3-91f5-d10fdd8128db)
+![hero_image](https://github.com/ishika184/Amazon-clone/assets/98172817/f1583c35-cdd1-444e-8af3-033e2de6e5a7)
